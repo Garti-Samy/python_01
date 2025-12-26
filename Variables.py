@@ -1,5 +1,5 @@
-main_name = "Garti"
-main_surname = "Samy"
+main_name = "Bernard"
+main_surname = "Claude"
 age = 27
 location = "Brussels"
 
