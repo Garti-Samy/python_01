@@ -24,3 +24,22 @@ print(social_medias)
 #delete a element from array : remove method
 social_medias.remove("X")
 print(social_medias)
+
+#Put the element in order : sort method
+social_medias.sort()
+print(social_medias)
+
+
+
+#Tuple ( can't be modify )
+list_of_numbers =(0,1,2,3)
+print(list_of_numbers)
+
+new_list_of_numbers =("Four","Five","Six")
+
+final_result = list_of_numbers + new_list_of_numbers
+print(final_result)
+
+
+#doing a error
+#print(social_medias[4])
